@@ -1,0 +1,10 @@
+PREFIX h: <http://example.org/halal#>
+SELECT ?kota ?produk ?produsen
+WHERE {
+  ?produsen h:berlokasiDi ?kota .
+  ?produk h:diproduksiOleh ?produsen .
+}
+ORDER BY ?kota
+
+
+

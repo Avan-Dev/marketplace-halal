@@ -1,0 +1,9 @@
+PREFIX h: <http://example.org/halal#>
+SELECT ?kategori (COUNT(?produk) AS ?jumlah)
+WHERE {
+  ?produk h:memilikiKategori ?kategori .
+  ?produk h:memilikiSertifikat ?sert .
+}
+GROUP BY ?kategori
+ORDER BY DESC(?jumlah)
+

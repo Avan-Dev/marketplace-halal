@@ -1,0 +1,929 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ns1="http://example.org/halal#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-01292_MUI_2023">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-01292/MUI/2023</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-10-30</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sumbawa">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_SemprongKudus">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Kudus"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-02020_MUI_2023">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-02020/MUI/2023</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-10-05</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Tahu_Bulat_Gurih">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_TahuBulattasik"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_PieSusBali">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Denpasar"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_RengginangKrupuk">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Cirebon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Teh_Jasmine_Premium">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_TehWangi"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Minuman"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-01083_MUI_2022"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Pie_Susu_Original">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_PieSusBali"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-03001_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_KopiSejahtera">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Surabaya"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-01401_MUI_2023">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-01401/MUI/2023</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-08-19</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Nasi_Jamblang">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_NasiJamblangKhas"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_TahuLestari">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Semarang"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Herbal">
+    <rdf:type rdf:resource="http://example.org/halal#Kategori"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_PecelMadiun">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Madiun"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Kopi_Flores_Bajawa">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_KopiFloresNTT"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Minuman"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-03003_MUI_2022"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Batik_Tulis_Klasik">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_CraftBatikKu"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Pakaian"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-01678_MUI_2023">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-01678/MUI/2023</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-12-02</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Batik_Sogan_Klasik">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_BatikSoloCantik"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Pakaian"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Aceh">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-00890_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-00890/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-07-01</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_MinyakKelapaAlami">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Bali"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Coklat_Kakao_Alami">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_CoklatNusantara"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-01002_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-00567_MUI_2025">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-00567/MUI/2025</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-02-20</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Abon_Sapi_Lezat_Pedas">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_AbonSapiLezat"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-00991_MUI_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-02021_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-02021/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-09</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Abon_Ikan_Serundeng">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_OlahanIkan"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-00789_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Jamu_Kunyit_Asam">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_JamuSehat"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Minuman"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-02001_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-02001/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-14</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Susu_Cair_Pasteurisasi">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_SusuSegarJaya"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Minuman"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Rengginang_Balado">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_RengginangKrupuk"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Teh_Biru_Talang">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_TehTalangJambi"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Minuman"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Batik_Pakaian">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_BatikHalal"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Pakaian"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-02022_MUI_2023">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-02022/MUI/2023</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-08-21</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Cirebon">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Lokasi">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Brem_Manis">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_BremMadiun"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-01521_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-01521/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-06-11</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-00345_MUI_2022">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-00345/MUI/2022</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-11-20</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>kadaluarsa</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Gula_Aren_Organik">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_GulaArenAsli"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_AremAremJogja">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Yogyakarta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_KopiGayoAceh">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Aceh"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-01850_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-01850/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-04-22</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-00789_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-00789/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-10</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_KueKeringBintang">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Jakarta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#tanggalTerbit">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_ManisanPalaLampung">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Lampung"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_BatikCirebonHalus">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Cirebon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Alat_Dapur_Stainless">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_PeralatanDapur"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Peralatan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-00890_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Rendang_Asli_Padang">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_RendangPadangMaknyus"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-02001_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Madiun">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Keripik_Talas_Bogor">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_SnackTalasBogor"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_RotiSehat">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Jakarta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_SnackTalasBogor">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Bogor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_SusuSegarJaya">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Bandung"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-01002_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-01002/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-21</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_JamuSehat">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Yogyakarta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_OlauKosmetik">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Solo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Kue_Nusantara">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_KueTradisional"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Denpasar">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_MaduMuria">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Kudus"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-00234_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-00234/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-03-05</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_CraftBatikKu">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Pekalongan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-02003_MUI_2022">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-02003/MUI/2022</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-10-19</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>kadaluarsa</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Krim_Wajah_Alami">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_KrimKosmetik"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Kosmetik"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-00345_MUI_2022"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_BatikSoloCantik">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Solo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sambal_Roasted_Chili">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_SambelBuRirin"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_RendangPadangMaknyus">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Padang"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#NTB">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_CoklatNusantara">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Bandung"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-00456_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-00456/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-06-01</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_KeripikMelinjoSunda">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Bandung"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Kategori">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Minyak_Telom_Murni">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_MinyakHerbalSehat"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Herbal"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-01790_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Batik_MegaMendung">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_BatikCirebonHalus"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Pakaian"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-02010_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Tasikmalaya">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Kopi_Arabica_Nusantara">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_KopiSejahtera"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Minuman"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-00123_MUI_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-01083_MUI_2022">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-01083/MUI/2022</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-09-11</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>kadaluarsa</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Keripik_Talas">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_KeripikKriuk"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Roti_Tepung_Ubi">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_RotiSehat"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-00234_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_OlahanIkan">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Surabaya"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sari_Buah_Nusantara">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_MinumanSejuk"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Minuman"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-00678_MUI_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Kue_Kering_Cheese">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_KueKeringBintang"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Padang">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#SertifikatHalal">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sambal_Cabe_Ijo">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_SambalDower"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-01292_MUI_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-02002_MUI_2023">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-02002/MUI/2023</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-11-20</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Madu_Hutan_Sumbawa">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_MaduSumbawa"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-03002_MUI_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Pakaian">
+    <rdf:type rdf:resource="http://example.org/halal#Kategori"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Jambi">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Kue_Semprong">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_SemprongKudus"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Garut">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-00123_MUI_2023">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-00123/MUI/2023</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-01-12</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sirup_Buah_Lokal">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_SirupBuahManis"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Minuman"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-01678_MUI_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Roti_Manis_Coklat">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_RotiManisJaya"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-01345_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Roti_Maryam_Lapis">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_RotiMaryamSemarang"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-02021_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#berlokasiDi">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_MaduSumbawa">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Sumbawa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Semarang">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#memilikiNomorSertifikat">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_TapeBondowoso">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Bondowoso"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Lampung">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-03001_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-03001/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-05-04</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-00678_MUI_2023">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-00678/MUI/2023</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-09-15</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_KopiFloresNTT">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#NTT"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Minyak_Kelapa_Murni">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_MinyakKelapaAlami"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Peralatan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-01401_MUI_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-01120_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-01120/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-03-08</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Jahe_Bubuk_Instan">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_BubukJaheHangat"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Minuman"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-01120_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Kemplang_Ikan_Asli">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_KemplangPalembang"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-02004_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_KueTradisional">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Jakarta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Bumbu_Pecel_Madiun">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_PecelMadiun"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-02022_MUI_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Kupang">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_AbonSapiLezat">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Malang"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_SiangSotoLamongan">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Lamongan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Daging_Sei_Asap">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_SeiSapiKupang"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Susu_Kedelai_Alami">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_SusuAlami"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Minuman"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-00456_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#memilikiSertifikat">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Lempuk_Durian_Riau">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_LempukDurianRiau"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-02003_MUI_2022"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Susu_Kambing_Pasteur">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_SusuKambing"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Minuman"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Lamongan">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Manisan_Pala">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_ManisanPalaLampung"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-02005_MUI_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Produk">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Bondowoso">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Kudus">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-03003_MUI_2022">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-03003/MUI/2022</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-11-10</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>kadaluarsa</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-02004_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-02004/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-28</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#diproduksiOleh">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_TehTalangJambi">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Jambi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Pekanbaru">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-01790_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-01790/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-03-14</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_KeripikKriuk">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Medan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_keripikJengkol">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Medan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_SabunHerbal">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Bandung"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_MinumanSejuk">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Makassar"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_BubukJaheHangat">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Garut"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Soto_Ayam_Lamongan">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_SiangSotoLamongan"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Mie_Rempaah_Bakar">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_MieRempahNusantara"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-01521_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-03002_MUI_2023">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-03002/MUI/2023</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-09-18</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_GudegBuNarti">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Yogyakarta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-02023_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-02023/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-03-18</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_SusuAlami">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Yogyakarta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Malang">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sabun_Campora">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_SabunHerbal"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Kosmetik"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Kopi_Gayo_Aceh_Arabica">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_KopiGayoAceh"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Minuman"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-02002_MUI_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Arem_Arem_Tradisional">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_AremAremJogja"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-02020_MUI_2023"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_KemplangPalembang">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Palembang"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Tape_Singkong">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_TapeBondowoso"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-02023_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Gudeg_Kering">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_GudegBuNarti"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Solo">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Keripik_Jengkol_Renyah">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_keripikJengkol"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_PepesanSunda">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Bandung"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-00991_MUI_2023">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-00991/MUI/2023</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-05-12</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_MinyakHerbalSehat">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#NTB"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Madu_Asli_Muria">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_MaduMuria"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-00567_MUI_2025"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Banten">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#statusSertifikat">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_BikaAmbonLezat">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Medan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Bika_Ambon_Manis">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_BikaAmbonLezat"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_PeralatanDapur">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Bandung"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Bali">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_TahuBulattasik">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Tasikmalaya"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Kacang_Disco_Bali">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_KacangDisco"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_KrimKosmetik">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Bandung"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_MieRempahNusantara">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Medan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_LempukDurianRiau">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Pekanbaru"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_KacangDisco">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Bali"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-02005_MUI_2023">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-02005/MUI/2023</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-06-11</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_SusuKambing">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Medan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-01345_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-01345/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-05</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#memilikiKategori">
+    <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_BremMadiun">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Madiun"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Bogor">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Tahu_Goreng_Sapi">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_TahuLestari"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Kosmetik">
+    <rdf:type rdf:resource="http://example.org/halal#Kategori"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Jakarta">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_RotiManisJaya">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Surabaya"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Emping_Melinjo_Sunda">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_KeripikMelinjoSunda"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Pepes_Ikan_Sunda">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_PepesanSunda"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+    <ns1:memilikiSertifikat rdf:resource="http://example.org/halal#Sertifikat_H-01850_MUI_2024"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Produsen">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_IkanAsapMaluku">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Ambon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_RotiMaryamSemarang">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Semarang"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Peralatan">
+    <rdf:type rdf:resource="http://example.org/halal#Kategori"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Serum_Wajah_Alami">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_OlauKosmetik"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Kosmetik"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Ikan_Asap_Papua">
+    <rdf:type rdf:resource="http://example.org/halal#Produk"/>
+    <ns1:diproduksiOleh rdf:resource="http://example.org/halal#UMKM_IkanAsapMaluku"/>
+    <ns1:memilikiKategori rdf:resource="http://example.org/halal#Makanan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_NasiJamblangKhas">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Cirebon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Surabaya">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Minuman">
+    <rdf:type rdf:resource="http://example.org/halal#Kategori"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_SambelBuRirin">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Surabaya"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_SirupBuahManis">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Makassar"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_BatikHalal">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Solo"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_SambalDower">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Padang"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Bandung">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Sertifikat_H-02010_MUI_2024">
+    <rdf:type rdf:resource="http://example.org/halal#SertifikatHalal"/>
+    <ns1:memilikiNomorSertifikat>H-02010/MUI/2024</ns1:memilikiNomorSertifikat>
+    <ns1:tanggalTerbit rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-03-02</ns1:tanggalTerbit>
+    <ns1:statusSertifikat>aktif</ns1:statusSertifikat>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_SeiSapiKupang">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Kupang"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_GulaArenAsli">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Banten"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Medan">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Makanan">
+    <rdf:type rdf:resource="http://example.org/halal#Kategori"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Palembang">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#NTT">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Pekalongan">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Ambon">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#UMKM_TehWangi">
+    <rdf:type rdf:resource="http://example.org/halal#Produsen"/>
+    <ns1:berlokasiDi rdf:resource="http://example.org/halal#Bogor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Yogyakarta">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/halal#Makassar">
+    <rdf:type rdf:resource="http://example.org/halal#Lokasi"/>
+  </rdf:Description>
+</rdf:RDF>

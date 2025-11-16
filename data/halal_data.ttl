@@ -1,0 +1,724 @@
+@prefix ns1: <http://example.org/halal#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ns1:Kategori a rdfs:Class .
+
+ns1:Lokasi a rdfs:Class .
+
+ns1:Produk a rdfs:Class .
+
+ns1:Produsen a rdfs:Class .
+
+ns1:SertifikatHalal a rdfs:Class .
+
+ns1:Abon_Ikan_Serundeng a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_OlahanIkan ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-00789_MUI_2024 .
+
+ns1:Abon_Sapi_Lezat_Pedas a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_AbonSapiLezat ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-00991_MUI_2023 .
+
+ns1:Alat_Dapur_Stainless a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_PeralatanDapur ;
+    ns1:memilikiKategori ns1:Peralatan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-00890_MUI_2024 .
+
+ns1:Arem_Arem_Tradisional a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_AremAremJogja ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-02020_MUI_2023 .
+
+ns1:Batik_MegaMendung a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_BatikCirebonHalus ;
+    ns1:memilikiKategori ns1:Pakaian ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-02010_MUI_2024 .
+
+ns1:Batik_Pakaian a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_BatikHalal ;
+    ns1:memilikiKategori ns1:Pakaian .
+
+ns1:Batik_Sogan_Klasik a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_BatikSoloCantik ;
+    ns1:memilikiKategori ns1:Pakaian .
+
+ns1:Batik_Tulis_Klasik a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_CraftBatikKu ;
+    ns1:memilikiKategori ns1:Pakaian .
+
+ns1:Bika_Ambon_Manis a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_BikaAmbonLezat ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Brem_Manis a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_BremMadiun ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Bumbu_Pecel_Madiun a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_PecelMadiun ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-02022_MUI_2023 .
+
+ns1:Coklat_Kakao_Alami a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_CoklatNusantara ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-01002_MUI_2024 .
+
+ns1:Daging_Sei_Asap a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_SeiSapiKupang ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Emping_Melinjo_Sunda a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_KeripikMelinjoSunda ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Gudeg_Kering a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_GudegBuNarti ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Gula_Aren_Organik a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_GulaArenAsli ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Ikan_Asap_Papua a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_IkanAsapMaluku ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Jahe_Bubuk_Instan a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_BubukJaheHangat ;
+    ns1:memilikiKategori ns1:Minuman ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-01120_MUI_2024 .
+
+ns1:Jamu_Kunyit_Asam a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_JamuSehat ;
+    ns1:memilikiKategori ns1:Minuman .
+
+ns1:Kacang_Disco_Bali a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_KacangDisco ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Kemplang_Ikan_Asli a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_KemplangPalembang ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-02004_MUI_2024 .
+
+ns1:Keripik_Jengkol_Renyah a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_keripikJengkol ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Keripik_Talas a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_KeripikKriuk ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Keripik_Talas_Bogor a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_SnackTalasBogor ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Kopi_Arabica_Nusantara a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_KopiSejahtera ;
+    ns1:memilikiKategori ns1:Minuman ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-00123_MUI_2023 .
+
+ns1:Kopi_Flores_Bajawa a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_KopiFloresNTT ;
+    ns1:memilikiKategori ns1:Minuman ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-03003_MUI_2022 .
+
+ns1:Kopi_Gayo_Aceh_Arabica a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_KopiGayoAceh ;
+    ns1:memilikiKategori ns1:Minuman ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-02002_MUI_2023 .
+
+ns1:Krim_Wajah_Alami a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_KrimKosmetik ;
+    ns1:memilikiKategori ns1:Kosmetik ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-00345_MUI_2022 .
+
+ns1:Kue_Kering_Cheese a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_KueKeringBintang ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Kue_Nusantara a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_KueTradisional ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Kue_Semprong a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_SemprongKudus ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Lempuk_Durian_Riau a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_LempukDurianRiau ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-02003_MUI_2022 .
+
+ns1:Madu_Asli_Muria a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_MaduMuria ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-00567_MUI_2025 .
+
+ns1:Madu_Hutan_Sumbawa a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_MaduSumbawa ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-03002_MUI_2023 .
+
+ns1:Manisan_Pala a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_ManisanPalaLampung ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-02005_MUI_2023 .
+
+ns1:Mie_Rempaah_Bakar a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_MieRempahNusantara ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-01521_MUI_2024 .
+
+ns1:Minyak_Kelapa_Murni a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_MinyakKelapaAlami ;
+    ns1:memilikiKategori ns1:Peralatan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-01401_MUI_2023 .
+
+ns1:Minyak_Telom_Murni a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_MinyakHerbalSehat ;
+    ns1:memilikiKategori ns1:Herbal ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-01790_MUI_2024 .
+
+ns1:Nasi_Jamblang a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_NasiJamblangKhas ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Pepes_Ikan_Sunda a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_PepesanSunda ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-01850_MUI_2024 .
+
+ns1:Pie_Susu_Original a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_PieSusBali ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-03001_MUI_2024 .
+
+ns1:Rendang_Asli_Padang a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_RendangPadangMaknyus ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-02001_MUI_2024 .
+
+ns1:Rengginang_Balado a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_RengginangKrupuk ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Roti_Manis_Coklat a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_RotiManisJaya ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-01345_MUI_2024 .
+
+ns1:Roti_Maryam_Lapis a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_RotiMaryamSemarang ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-02021_MUI_2024 .
+
+ns1:Roti_Tepung_Ubi a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_RotiSehat ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-00234_MUI_2024 .
+
+ns1:Sabun_Campora a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_SabunHerbal ;
+    ns1:memilikiKategori ns1:Kosmetik .
+
+ns1:Sambal_Cabe_Ijo a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_SambalDower ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-01292_MUI_2023 .
+
+ns1:Sambal_Roasted_Chili a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_SambelBuRirin ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Sari_Buah_Nusantara a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_MinumanSejuk ;
+    ns1:memilikiKategori ns1:Minuman ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-00678_MUI_2023 .
+
+ns1:Serum_Wajah_Alami a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_OlauKosmetik ;
+    ns1:memilikiKategori ns1:Kosmetik .
+
+ns1:Sirup_Buah_Lokal a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_SirupBuahManis ;
+    ns1:memilikiKategori ns1:Minuman ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-01678_MUI_2023 .
+
+ns1:Soto_Ayam_Lamongan a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_SiangSotoLamongan ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Susu_Cair_Pasteurisasi a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_SusuSegarJaya ;
+    ns1:memilikiKategori ns1:Minuman .
+
+ns1:Susu_Kambing_Pasteur a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_SusuKambing ;
+    ns1:memilikiKategori ns1:Minuman .
+
+ns1:Susu_Kedelai_Alami a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_SusuAlami ;
+    ns1:memilikiKategori ns1:Minuman ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-00456_MUI_2024 .
+
+ns1:Tahu_Bulat_Gurih a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_TahuBulattasik ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Tahu_Goreng_Sapi a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_TahuLestari ;
+    ns1:memilikiKategori ns1:Makanan .
+
+ns1:Tape_Singkong a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_TapeBondowoso ;
+    ns1:memilikiKategori ns1:Makanan ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-02023_MUI_2024 .
+
+ns1:Teh_Biru_Talang a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_TehTalangJambi ;
+    ns1:memilikiKategori ns1:Minuman .
+
+ns1:Teh_Jasmine_Premium a ns1:Produk ;
+    ns1:diproduksiOleh ns1:UMKM_TehWangi ;
+    ns1:memilikiKategori ns1:Minuman ;
+    ns1:memilikiSertifikat ns1:Sertifikat_H-01083_MUI_2022 .
+
+ns1:berlokasiDi a rdf:Property .
+
+ns1:diproduksiOleh a rdf:Property .
+
+ns1:memilikiKategori a rdf:Property .
+
+ns1:memilikiNomorSertifikat a rdf:Property .
+
+ns1:memilikiSertifikat a rdf:Property .
+
+ns1:statusSertifikat a rdf:Property .
+
+ns1:tanggalTerbit a rdf:Property .
+
+ns1:Aceh a ns1:Lokasi .
+
+ns1:Ambon a ns1:Lokasi .
+
+ns1:Banten a ns1:Lokasi .
+
+ns1:Bondowoso a ns1:Lokasi .
+
+ns1:Denpasar a ns1:Lokasi .
+
+ns1:Garut a ns1:Lokasi .
+
+ns1:Herbal a ns1:Kategori .
+
+ns1:Jambi a ns1:Lokasi .
+
+ns1:Kupang a ns1:Lokasi .
+
+ns1:Lamongan a ns1:Lokasi .
+
+ns1:Lampung a ns1:Lokasi .
+
+ns1:Malang a ns1:Lokasi .
+
+ns1:NTB a ns1:Lokasi .
+
+ns1:NTT a ns1:Lokasi .
+
+ns1:Palembang a ns1:Lokasi .
+
+ns1:Pekalongan a ns1:Lokasi .
+
+ns1:Pekanbaru a ns1:Lokasi .
+
+ns1:Sertifikat_H-00123_MUI_2023 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-00123/MUI/2023" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2023-01-12"^^xsd:date .
+
+ns1:Sertifikat_H-00234_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-00234/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-03-05"^^xsd:date .
+
+ns1:Sertifikat_H-00345_MUI_2022 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-00345/MUI/2022" ;
+    ns1:statusSertifikat "kadaluarsa" ;
+    ns1:tanggalTerbit "2022-11-20"^^xsd:date .
+
+ns1:Sertifikat_H-00456_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-00456/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-06-01"^^xsd:date .
+
+ns1:Sertifikat_H-00567_MUI_2025 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-00567/MUI/2025" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2025-02-20"^^xsd:date .
+
+ns1:Sertifikat_H-00678_MUI_2023 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-00678/MUI/2023" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2023-09-15"^^xsd:date .
+
+ns1:Sertifikat_H-00789_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-00789/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-02-10"^^xsd:date .
+
+ns1:Sertifikat_H-00890_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-00890/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-07-01"^^xsd:date .
+
+ns1:Sertifikat_H-00991_MUI_2023 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-00991/MUI/2023" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2023-05-12"^^xsd:date .
+
+ns1:Sertifikat_H-01002_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-01002/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-01-21"^^xsd:date .
+
+ns1:Sertifikat_H-01083_MUI_2022 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-01083/MUI/2022" ;
+    ns1:statusSertifikat "kadaluarsa" ;
+    ns1:tanggalTerbit "2022-09-11"^^xsd:date .
+
+ns1:Sertifikat_H-01120_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-01120/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-03-08"^^xsd:date .
+
+ns1:Sertifikat_H-01292_MUI_2023 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-01292/MUI/2023" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2023-10-30"^^xsd:date .
+
+ns1:Sertifikat_H-01345_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-01345/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-02-05"^^xsd:date .
+
+ns1:Sertifikat_H-01401_MUI_2023 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-01401/MUI/2023" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2023-08-19"^^xsd:date .
+
+ns1:Sertifikat_H-01521_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-01521/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-06-11"^^xsd:date .
+
+ns1:Sertifikat_H-01678_MUI_2023 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-01678/MUI/2023" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2023-12-02"^^xsd:date .
+
+ns1:Sertifikat_H-01790_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-01790/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-03-14"^^xsd:date .
+
+ns1:Sertifikat_H-01850_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-01850/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-04-22"^^xsd:date .
+
+ns1:Sertifikat_H-02001_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-02001/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-02-14"^^xsd:date .
+
+ns1:Sertifikat_H-02002_MUI_2023 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-02002/MUI/2023" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2023-11-20"^^xsd:date .
+
+ns1:Sertifikat_H-02003_MUI_2022 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-02003/MUI/2022" ;
+    ns1:statusSertifikat "kadaluarsa" ;
+    ns1:tanggalTerbit "2022-10-19"^^xsd:date .
+
+ns1:Sertifikat_H-02004_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-02004/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-02-28"^^xsd:date .
+
+ns1:Sertifikat_H-02005_MUI_2023 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-02005/MUI/2023" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2023-06-11"^^xsd:date .
+
+ns1:Sertifikat_H-02010_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-02010/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-03-02"^^xsd:date .
+
+ns1:Sertifikat_H-02020_MUI_2023 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-02020/MUI/2023" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2023-10-05"^^xsd:date .
+
+ns1:Sertifikat_H-02021_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-02021/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-01-09"^^xsd:date .
+
+ns1:Sertifikat_H-02022_MUI_2023 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-02022/MUI/2023" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2023-08-21"^^xsd:date .
+
+ns1:Sertifikat_H-02023_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-02023/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-03-18"^^xsd:date .
+
+ns1:Sertifikat_H-03001_MUI_2024 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-03001/MUI/2024" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2024-05-04"^^xsd:date .
+
+ns1:Sertifikat_H-03002_MUI_2023 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-03002/MUI/2023" ;
+    ns1:statusSertifikat "aktif" ;
+    ns1:tanggalTerbit "2023-09-18"^^xsd:date .
+
+ns1:Sertifikat_H-03003_MUI_2022 a ns1:SertifikatHalal ;
+    ns1:memilikiNomorSertifikat "H-03003/MUI/2022" ;
+    ns1:statusSertifikat "kadaluarsa" ;
+    ns1:tanggalTerbit "2022-11-10"^^xsd:date .
+
+ns1:Sumbawa a ns1:Lokasi .
+
+ns1:Tasikmalaya a ns1:Lokasi .
+
+ns1:UMKM_AbonSapiLezat a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Malang .
+
+ns1:UMKM_AremAremJogja a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Yogyakarta .
+
+ns1:UMKM_BatikCirebonHalus a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Cirebon .
+
+ns1:UMKM_BatikHalal a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Solo .
+
+ns1:UMKM_BatikSoloCantik a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Solo .
+
+ns1:UMKM_BikaAmbonLezat a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Medan .
+
+ns1:UMKM_BremMadiun a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Madiun .
+
+ns1:UMKM_BubukJaheHangat a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Garut .
+
+ns1:UMKM_CoklatNusantara a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Bandung .
+
+ns1:UMKM_CraftBatikKu a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Pekalongan .
+
+ns1:UMKM_GudegBuNarti a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Yogyakarta .
+
+ns1:UMKM_GulaArenAsli a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Banten .
+
+ns1:UMKM_IkanAsapMaluku a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Ambon .
+
+ns1:UMKM_JamuSehat a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Yogyakarta .
+
+ns1:UMKM_KacangDisco a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Bali .
+
+ns1:UMKM_KemplangPalembang a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Palembang .
+
+ns1:UMKM_KeripikKriuk a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Medan .
+
+ns1:UMKM_KeripikMelinjoSunda a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Bandung .
+
+ns1:UMKM_KopiFloresNTT a ns1:Produsen ;
+    ns1:berlokasiDi ns1:NTT .
+
+ns1:UMKM_KopiGayoAceh a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Aceh .
+
+ns1:UMKM_KopiSejahtera a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Surabaya .
+
+ns1:UMKM_KrimKosmetik a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Bandung .
+
+ns1:UMKM_KueKeringBintang a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Jakarta .
+
+ns1:UMKM_KueTradisional a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Jakarta .
+
+ns1:UMKM_LempukDurianRiau a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Pekanbaru .
+
+ns1:UMKM_MaduMuria a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Kudus .
+
+ns1:UMKM_MaduSumbawa a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Sumbawa .
+
+ns1:UMKM_ManisanPalaLampung a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Lampung .
+
+ns1:UMKM_MieRempahNusantara a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Medan .
+
+ns1:UMKM_MinumanSejuk a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Makassar .
+
+ns1:UMKM_MinyakHerbalSehat a ns1:Produsen ;
+    ns1:berlokasiDi ns1:NTB .
+
+ns1:UMKM_MinyakKelapaAlami a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Bali .
+
+ns1:UMKM_NasiJamblangKhas a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Cirebon .
+
+ns1:UMKM_OlahanIkan a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Surabaya .
+
+ns1:UMKM_OlauKosmetik a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Solo .
+
+ns1:UMKM_PecelMadiun a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Madiun .
+
+ns1:UMKM_PepesanSunda a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Bandung .
+
+ns1:UMKM_PeralatanDapur a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Bandung .
+
+ns1:UMKM_PieSusBali a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Denpasar .
+
+ns1:UMKM_RendangPadangMaknyus a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Padang .
+
+ns1:UMKM_RengginangKrupuk a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Cirebon .
+
+ns1:UMKM_RotiManisJaya a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Surabaya .
+
+ns1:UMKM_RotiMaryamSemarang a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Semarang .
+
+ns1:UMKM_RotiSehat a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Jakarta .
+
+ns1:UMKM_SabunHerbal a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Bandung .
+
+ns1:UMKM_SambalDower a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Padang .
+
+ns1:UMKM_SambelBuRirin a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Surabaya .
+
+ns1:UMKM_SeiSapiKupang a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Kupang .
+
+ns1:UMKM_SemprongKudus a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Kudus .
+
+ns1:UMKM_SiangSotoLamongan a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Lamongan .
+
+ns1:UMKM_SirupBuahManis a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Makassar .
+
+ns1:UMKM_SnackTalasBogor a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Bogor .
+
+ns1:UMKM_SusuAlami a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Yogyakarta .
+
+ns1:UMKM_SusuKambing a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Medan .
+
+ns1:UMKM_SusuSegarJaya a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Bandung .
+
+ns1:UMKM_TahuBulattasik a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Tasikmalaya .
+
+ns1:UMKM_TahuLestari a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Semarang .
+
+ns1:UMKM_TapeBondowoso a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Bondowoso .
+
+ns1:UMKM_TehTalangJambi a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Jambi .
+
+ns1:UMKM_TehWangi a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Bogor .
+
+ns1:UMKM_keripikJengkol a ns1:Produsen ;
+    ns1:berlokasiDi ns1:Medan .
+
+ns1:Bali a ns1:Lokasi .
+
+ns1:Bogor a ns1:Lokasi .
+
+ns1:Kudus a ns1:Lokasi .
+
+ns1:Madiun a ns1:Lokasi .
+
+ns1:Makassar a ns1:Lokasi .
+
+ns1:Padang a ns1:Lokasi .
+
+ns1:Peralatan a ns1:Kategori .
+
+ns1:Semarang a ns1:Lokasi .
+
+ns1:Cirebon a ns1:Lokasi .
+
+ns1:Jakarta a ns1:Lokasi .
+
+ns1:Kosmetik a ns1:Kategori .
+
+ns1:Solo a ns1:Lokasi .
+
+ns1:Pakaian a ns1:Kategori .
+
+ns1:Surabaya a ns1:Lokasi .
+
+ns1:Yogyakarta a ns1:Lokasi .
+
+ns1:Medan a ns1:Lokasi .
+
+ns1:Bandung a ns1:Lokasi .
+
+ns1:Minuman a ns1:Kategori .
+
+ns1:Makanan a ns1:Kategori .
+

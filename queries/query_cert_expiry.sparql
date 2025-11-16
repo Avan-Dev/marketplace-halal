@@ -1,0 +1,9 @@
+PREFIX h: <http://example.org/halal#>
+SELECT ?produk ?nomor ?tgl ?status
+WHERE {
+  ?produk h:memilikiSertifikat ?sert .
+  ?sert h:memilikiNomorSertifikat ?nomor .
+  OPTIONAL { ?sert h:tanggalTerbit ?tgl . }
+  OPTIONAL { ?sert h:statusSertifikat ?status . }
+}
+ORDER BY DESC(?tgl)

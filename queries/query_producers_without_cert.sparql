@@ -1,0 +1,11 @@
+PREFIX h: <http://example.org/halal#>
+SELECT DISTINCT ?produsen ?produk ?kota
+WHERE {
+  ?produk a h:Produk .
+  ?produk h:diproduksiOleh ?produsen .
+  OPTIONAL { ?produk h:memilikiSertifikat ?sert . }
+  ?produsen h:berlokasiDi ?kota .
+  FILTER(!bound(?sert))
+}
+
+
