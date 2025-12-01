@@ -108,7 +108,7 @@ elif menu == "CQ1 - Produk per Lokasi":
     st.dataframe(pd.DataFrame(results, columns=["Produk", "Produsen", "Lokasi"]), use_container_width=True)
 
 # ===============================
-# CQ2 - Produk Bersertifikat
+# CQ2 - Produk Bersertifikat (Dengan Search)
 # ===============================
 elif menu == "CQ2 - Produk Bersertifikat":
     st.subheader("CQ2 - Produk Bersertifikat")
@@ -135,10 +135,17 @@ elif menu == "CQ2 - Produk Bersertifikat":
         ])
 
     df = pd.DataFrame(results, columns=["Produk", "Nomor Sertifikat", "Tanggal Terbit", "Status"])
+
+    # 🔍 Search input
+    search = st.text_input("Cari Nomor Sertifikat:")
+
+    if search:
+        df = df[df["Nomor Sertifikat"].str.contains(search, case=False, na=False)]
+
     st.dataframe(df, use_container_width=True)
 
 # ===============================
-# CQ3 - Produsen tanpa Sertifikat
+# CQ3 - Produsen tanpa Sertifikat (Dengan Search)
 # ===============================
 elif menu == "CQ3 - Produsen tanpa Sertifikat":
     st.subheader("CQ3 - Produsen tanpa Sertifikat")
@@ -161,7 +168,15 @@ elif menu == "CQ3 - Produsen tanpa Sertifikat":
         ])
 
     df = pd.DataFrame(results, columns=["Produsen", "Produk"])
+
+    # 🔍 Search input
+    search = st.text_input("Cari Nama Produsen:")
+
+    if search:
+        df = df[df["Produsen"].str.contains(search, case=False, na=False)]
+
     st.dataframe(df, use_container_width=True)
+
 
 # ===============================
 # CQ4 - Kategori dengan Produk Bersertifikat Terbanyak
@@ -227,3 +242,4 @@ elif menu == "Jalankan Query SPARQL":
                 st.error(f"Terjadi kesalahan saat menjalankan query: {e}")
     else:
         st.info("Belum ada file .sparql di folder 'queries/'.")
+
